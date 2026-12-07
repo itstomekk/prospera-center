@@ -57,6 +57,18 @@
 - After the switch: confirm zone `active`, both Pages domains `active`, apex 200, www 301, `/api/subscribe` 422 on a
   bad email, then unpublish Lovable after 2 weeks.
 
+## Nameserver switch (2026-12-06)
+
+- Done through the Namecheap API via a temporary relay PHP on the Smarthost server (fixed outbound IP
+  `91.211.220.54`, whitelisted by Tomek; Tomek's home IP changes too often). Relay deleted after use. Registry shows
+  hunts/treasure.ns.cloudflare.com since 2026-12-07T06:07Z.
+- The Cloudflare zone had been deleted after a month pending; re-created (same id and nameservers), records restored.
+  Namecheap had more records than public DNS showed: 5 `eforward` MX (Namecheap email forwarding), Resend sending
+  records (`send` MX + SPF, `resend._domainkey`) and `_lovable` TXT. All copied to Cloudflare. Backup of the Namecheap
+  set: `ops/namecheap-dns-before-2026-12-06.json`. Namecheap email forwarding may stop working off BasicDNS; check.
+- Pages domains re-validated (`pending`). `ops/wait_active.py` (log `ops/wait_active.log`) polls until the zone and
+  both domains are active and the live build matches pages.dev.
+
 ## SEO (2026-11-02)
 
 - New 1200x630 `public/og-image.png` (rendered from a purpose-built card in the site's colours and fonts) replaces
