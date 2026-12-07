@@ -68,6 +68,10 @@
   set: `ops/namecheap-dns-before-2026-12-06.json`. Namecheap email forwarding may stop working off BasicDNS; check.
 - Pages domains re-validated (`pending`). `ops/wait_active.py` (log `ops/wait_active.log`) polls until the zone and
   both domains are active and the live build matches pages.dev.
+- **LIVE 2026-12-07:** zone active. The apex Pages domain stayed `deactivated` after the zone came back; deleting and
+  re-adding both custom domains fixed it. prospera.center serves the pages.dev build (`index-CYp7-blo.js`, no Lovable),
+  www 301 -> apex via redirect rule, `/api/subscribe` 422 on a bad email. `www` Pages domain still `pending`
+  (harmless: the redirect answers first). Unpublish Lovable after 2026-12-21.
 
 ## SEO (2026-11-02)
 
