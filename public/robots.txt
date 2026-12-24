@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://prospera.center/sitemap.xml
+Sitemap: https://prospera-center.pages.dev/sitemap.xml

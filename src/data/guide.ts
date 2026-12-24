@@ -8,7 +8,7 @@ export const SITE = {
   instagram: "https://instagram.com/dunaresidences",
   discord: "https://discord.gg/FKSGnQWxXp",
   prospera: "https://prospera.co",
-  eventsSource: "https://prospera.place",
+  eventsSource: "https://prospera-place.pages.dev",
 };
 
 export interface Contact {

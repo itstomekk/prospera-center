@@ -1,5 +1,13 @@
 # HANDOFF: Próspera Center
 
+## TEMPORARY ADDRESS (2026-12-24): https://prospera-center.pages.dev
+
+The domain prospera.center expired on 2026-12-19 and Tomek decided not to renew it for now. The site runs on pages.dev.
+Links in index.html, public/robots.txt and public/sitemap.xml point there, and `eventsSource` in src/data/guide.ts points at
+https://prospera-place.pages.dev. To go back after a renewal: replace `https://prospera-center.pages.dev/` with
+`https://prospera.center/` in those three files, restore `eventsSource`, and check that the nameservers are the Cloudflare pair again
+(zone 877a993b1420e9c9780d458e52a512f5). pages.dev stays noindex. Mail to @prospera.center does not work while the domain is expired.
+
 ## Status (2026-11-01)
 
 - Migrated from Lovable (project `ec83379a-402c-46bd-b9da-d84cbc593ac4`) to Cloudflare Pages + D1.
